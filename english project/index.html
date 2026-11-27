@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Renewable Energy - مستقبل الطاقة النظيفة">
+  <title>Renewable Energy — مستقبل الطاقة النظيفة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Renewable Energy home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M24 5c-3 8-8 14-14 18 7 1 12 5 14 12 2-7 7-11 14-12-6-4-11-10-14-18Z"/><circle cx="24" cy="24" r="3"/></svg>
+      </span>
+      <span><strong>RENEWABLE</strong><small>ENERGY</small></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#home" data-nav="home" data-i18n="nav.home">الرئيسية</a>
+      <div class="nav-dropdown">
+        <button type="button" data-i18n="nav.sources">المصادر <span>⌄</span></button>
+        <div class="dropdown-panel" id="sources-menu"></div>
+      </div>
+      <a href="#compare" data-nav="compare" data-i18n="nav.compare">المقارنة</a>
+      <a href="#benefits" data-nav="benefits" data-i18n="nav.benefits">الفوائد</a>
+      <a href="#future" data-nav="future" data-i18n="nav.future">المستقبل</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="icon-btn" id="search-btn" type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </button>
+      <button class="icon-btn" id="theme-btn" type="button" aria-label="Theme">
+        <svg class="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
+      </button>
+      <div class="lang-wrap">
+        <button class="lang-btn" id="lang-btn" type="button"><span id="lang-flag">🇸🇦</span><span id="lang-name">العربية</span><span>⌄</span></button>
+        <div class="lang-menu" id="lang-menu">
+          <button type="button" data-lang="ar">🇸🇦 <span>العربية</span></button>
+          <button type="button" data-lang="en">🇬🇧 <span>English</span></button>
+          <button type="button" data-lang="fr">🇫🇷 <span>Français</span></button>
+        </div>
+      </div>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="search-overlay" id="search-overlay" aria-hidden="true">
+    <button class="search-close" id="search-close" type="button">×</button>
+    <div class="search-box">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      <input id="search-input" type="search" autocomplete="off" data-i18n-placeholder="search.placeholder">
+    </div>
+    <div id="search-results" class="search-results"></div>
+  </div>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✦</span><span><strong>RENEWABLE</strong><small>ENERGY</small></span></a>
+        <p data-i18n="footer.about">معرفة موثوقة تصنع مستقبلاً أنظف للطاقة والكوكب.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.explore">استكشف</h4>
+        <a href="#solar" data-i18n="sources.solar.name">الطاقة الشمسية</a>
+        <a href="#wind" data-i18n="sources.wind.name">طاقة الرياح</a>
+        <a href="#hydro" data-i18n="sources.hydro.name">الطاقة المائية</a>
+      </div>
+      <div>
+        <h4 data-i18n="footer.resources">الموارد</h4>
+        <a href="#compare" data-i18n="nav.compare">المقارنة</a>
+        <a href="#benefits" data-i18n="nav.benefits">الفوائد</a>
+        <a href="#future" data-i18n="nav.future">المستقبل</a>
+      </div>
+      <div>
+        <h4 data-i18n="footer.sources">مصادر موثوقة</h4>
+        <a href="https://www.iea.org/" target="_blank" rel="noopener">IEA</a>
+        <a href="https://www.irena.org/" target="_blank" rel="noopener">IRENA</a>
+        <a href="https://www.ipcc.ch/" target="_blank" rel="noopener">IPCC</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span data-i18n="footer.rights">© 2026 Renewable Energy</span><span data-i18n="footer.educational">موقع علمي وتعليمي</span></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
